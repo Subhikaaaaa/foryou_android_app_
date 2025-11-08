@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">ForYou</string>
+    <string name="app_tagline">Emergency Response Service</string>
+    
+    <!-- Home Screen -->
+    <string name="hero_title">At Your Service</string>
+    <string name="hero_description">Your one-stop emergency response service</string>
+    <string name="emergency_sos">EMERGENCY SOS</string>
+    <string name="dial_112">Dial 112</string>
+    
+    <!-- Emergency Services -->
+    <string name="police">Police</string>
+    <string name="fire">Fire</string>
+    <string name="medical">Medical</string>
+    <string name="disaster">Disaster</string>
+    <string name="woman">Woman</string>
+    <string name="child">Child</string>
+    <string name="elderly">Elderly</string>
+    <string name="railway">Railway</string>
+    
+    <!-- Permissions -->
+    <string name="permission_location">Location permission is required for emergency services</string>
+    <string name="permission_call">Call permission is required to dial emergency numbers</string>
+    <string name="permission_sms">SMS permission is required to send emergency alerts</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="battery_auto_sos">Low Battery Auto SOS</string>
+    <string name="battery_threshold">Battery Threshold</string>
+    <string name="location_tracking">Location Tracking</string>
+    
+    <!-- Errors -->
+    <string name="error_location_unavailable">Location unavailable</string>
+    <string name="profile_button">Profile</string>
+    <string name="faq_button">FAQ</string>
+    <string name="dial_112_button">Dial 112</string>
+    <string name="track_me_button">Track Me</string>
+    <string name="sos_button_text">EMERGENCY SOS</string>
+    <string name="police_near_me">Police Station Near Me</string>
+    <string name="emergency_services_title">Emergency Services</string>
+    <string name="police_button">POLICE\n100</string>
+    <string name="fire_button">FIRE\n101</string>
+    <string name="medical_button">MEDICAL\n102</string>
+    <string name="disaster_button">DISASTER\n108</string>
+    <string name="woman_button">WOMAN\n1091</string>
+    <string name="child_button">CHILD\n1098</string>
+    <string name="elderly_button">ELDERLY\n14567</string>
+    <string name="railway_button">RAILWAY\n139</string>
+    <string name="description_hint">Briefly describe the situation</string>
+    <string name="send_sms_button">Send SMS to Emergency Contacts</string>
+    <string name="service_title">At Your Service</string>
+    <string name="service_subtitle">Your one-stop emergency response service</string>
+    <string name="error_sms_failed">Failed to send emergency message</string>
+</resources>

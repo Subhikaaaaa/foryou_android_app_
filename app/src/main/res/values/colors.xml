@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_red">#C62828</color>
+    <color name="primary_dark">#8E0000</color>
+    <color name="primary_light">#FF5F52</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_blue">#1976D2</color>
+    <color name="accent_green">#388E3C</color>
+    
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#F5F5F5</color>
+    <color name="gray_dark">#757575</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    
+    <!-- Emergency Service Colors -->
+    <color name="police_blue">#1976D2</color>
+    <color name="fire_red">#D32F2F</color>
+    <color name="medical_green">#388E3C</color>
+    <color name="disaster_orange">#F57C00</color>
+    <color name="woman_pink">#C2185B</color>
+    <color name="child_purple">#7B1FA2</color>
+    <color name="elderly_teal">#00796B</color>
+    <color name="railway_gray">#455A64</color>
+</resources>
