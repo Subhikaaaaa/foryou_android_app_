@@ -1,4 +1,4 @@
-# 112 For Her - Emergency Services App
+# 112 For You - Emergency Services App
 
 A comprehensive Android emergency response application similar to India's national emergency number service (112). This app provides quick access to emergency services, location tracking, automatic SOS alerts, and police station finder.
 
