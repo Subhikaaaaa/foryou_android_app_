@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:theme="@style/Theme.ForYou.AppBarOverlay">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                android:background="?attr/colorPrimary"
+                app:popupTheme="@style/Theme.ForYou.PopupOverlay" />
+
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Hero Section -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/ic_launcher_background"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/service_title"
+                        android:textColor="@android:color/white"
+                        android:textSize="32sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center"
+                        android:text="@string/service_subtitle"
+                        android:textColor="@android:color/white"
+                        android:textSize="16sp" />
+
+                </LinearLayout>
+
+                <!-- Navigation Grid -->
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:columnCount="3"
+                    android:rowCount="2">
+
+                    <Button
+                        android:id="@+id/btnProfile"
+                        android:layout_width="0dp"
+                        android:layout_height="80dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="4dp"
+                        android:text="@string/profile_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnTopQuestions"
+                        android:layout_width="0dp"
+                        android:layout_height="80dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="4dp"
+                        android:text="@string/faq_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnDial112"
+                        android:layout_width="0dp"
+                        android:layout_height="80dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="4dp"
+                        android:text="@string/dial_112_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnTrackMe"
+                        android:layout_width="0dp"
+                        android:layout_height="80dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="4dp"
+                        android:text="@string/track_me_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnNearestPolice"
+                        android:layout_width="0dp"
+                        android:layout_height="80dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="4dp"
+                        android:text="@string/police_near_me"
+                        android:textSize="12sp" />
+
+                </GridLayout>
+
+                <!-- Emergency Categories -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/emergency_services_title"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:columnCount="4"
+                    android:rowCount="2">
+
+                    <Button
+                        android:id="@+id/btnPolice"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#1976D2"
+                        android:text="@string/police_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnFire"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#D32F2F"
+                        android:text="@string/fire_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnMedical"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#388E3C"
+                        android:text="@string/medical_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnDisaster"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#F57C00"
+                        android:text="@string/disaster_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnWoman"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#C2185B"
+                        android:text="@string/woman_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnChild"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#7B1FA2"
+                        android:text="@string/child_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnElderly"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#00796B"
+                        android:text="@string/elderly_button"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnRailway"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_columnWeight="1"
+                        android:layout_margin="2dp"
+                        android:backgroundTint="#455A64"
+                        android:text="@string/railway_button"
+                        android:textSize="12sp" />
+
+                </GridLayout>
+
+                <!-- Input Section -->
+                <EditText
+                    android:id="@+id/editTextDescription"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@android:color/black"
+                    android:textColor="@android:color/white"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:gravity="top|start"
+                    android:hint="@string/description_hint"
+                    android:inputType="textMultiLine"
+                    android:padding="8dp"
+                    android:autofillHints="none"/>
+
+                <Button
+                    android:id="@+id/btnSend"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/send_sms_button" />
+
+                <!-- Emergency SOS Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sosButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:backgroundTint="#C62828"
+                    android:minHeight="80dp"
+                    android:text="@string/sos_button_text"
+                    android:textColor="@android:color/white"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:fitsSystemWindows="true"
+        app:headerLayout="@layout/nav_header"
+        app:menu="@menu/nav_menu" />
+
+</androidx.drawerlayout.widget.DrawerLayout>
